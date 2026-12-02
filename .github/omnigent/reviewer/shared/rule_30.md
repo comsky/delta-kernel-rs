@@ -7,12 +7,13 @@ that the change affects, including references and usage examples.
 affected explanations, names, links, and examples remain correct and consistent? Check parameter,
 return-value, and error semantics where documented, including public safety claims.
 
-**A finding must show:** The quoted claim or broken reference, the changed behavior or API it
-concerns, and source evidence of the mismatch and its consequence. Follow relevant callees and
-check the intended contract before deciding which statement is wrong. For an example, identify
-the incompatible API use or incorrect result; do not claim compilation or execution without
-execution evidence. Distinguish a descriptive claim from a normative requirement: if code
-violates the intended contract, report the code defect rather than weaken correct documentation.
+**A finding must show:** The quoted claim or broken reference, the behavior or API it concerns,
+the causal documentation or code change, and source evidence of the mismatch and its consequence.
+Follow relevant callees and check the intended contract before deciding which statement is wrong.
+For an example, identify the incompatible API use or incorrect result; do not claim compilation or
+execution without execution evidence. Distinguish a descriptive claim from a normative requirement:
+if code violates the intended contract, report the code defect rather than weaken correct
+documentation.
 
 **Do not flag:** A correct requirement merely because the implementation violates it. Accurate
 cross-references, including test references, are legitimate. Different levels of detail across
