@@ -19,8 +19,9 @@ identifies the specific failure, otherwise a stable substring via
 `assert_result_error_with_message`. Neither a variant nor a stable substring is a defect by
 itself; do not require brittle exact full-message matches.
 
-**Example input (illustrative):** A regression test for a scan predicate uses rows with values
-`1` and `2`, filters for `2`, and asserts only that the returned rows are nonempty.
+**Example input (illustrative):** A regression test for a row-filtering helper whose contract
+requires exact matches uses rows with values `1` and `2`, requests rows equal to `2`, and asserts
+only that the returned rows are nonempty.
 
 **Incorrect:** Accept that assertion as proof of predicate correctness. Returning both rows,
 or returning only the row with value `1`, also passes it.

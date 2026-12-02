@@ -64,9 +64,9 @@ guidance. Other changes do not automatically require all-cloud or all-feature co
 
 Use rule_28 for assertion adequacy and rule_29 for independence and reliable execution. Also check:
 - Are test names descriptive of the scenario and expected behavior?
-- When tests share the same flow and differ only in setup, inputs or expected results, can a nearby
-  `rstest` gain a case instead of duplicating the test? Use independent parameter axes where
-  appropriate; different test flows need not be forced into one parameterized function.
+- Use `rstest` when tests share the same flow and differ only in setup, inputs or expected results.
+  Before adding a test, check whether a nearby test can gain a case. Use independent parameter axes
+  where appropriate; different test flows need not be forced into one parameterized function.
 - Do fixtures and shared helpers express the relevant state and contract? Reuse suitable existing
   fixtures and helpers. Minimal synthetic fixtures and lower-level setup can be appropriate,
   including for malformed inputs that a table builder cannot express.
