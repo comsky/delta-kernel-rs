@@ -1,7 +1,7 @@
 ### rule_32: public APIs have docs and usable caller contracts
 
-**Applies when:** Reviewing new or changed public APIs and their documentation, especially
-unsafe APIs with caller obligations.
+**Applies when:** Reviewing new or changed public APIs, or changes to public API documentation,
+especially unsafe APIs with caller obligations.
 
 **Question:** Do public modules, types, traits, macros, functions, and methods have required doc
 comments, and do those docs explain the information callers need to use the API correctly?
@@ -13,8 +13,8 @@ information. For a substantive contract gap, explain what the caller cannot esta
 consequence. For an unsafe API, identify the actual precondition that callers cannot uphold from
 the documented contract; a missing heading alone does not prove unsafe behavior. Ordinary doc
 omissions are nonblocking convention findings and remain subject to configured-lint suppression.
-False safety claims use rule_30; the safety of the operation itself belongs to correctness
-review. Do not create a second finding merely to restate a code defect as a docs issue.
+The safety of the operation itself belongs to correctness review. Do not create a second finding
+merely to restate a code defect as a docs issue.
 
 **Do not flag:** Missing exhaustive parameter, return, or error inventories already clear from
 the signature, types, or surrounding contract. `# Arguments`, `# Returns`, and `# Errors`

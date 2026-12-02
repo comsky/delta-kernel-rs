@@ -27,7 +27,7 @@ Review all documentation touched by or relevant to recent code changes in the PR
 2. **Inspect changed items and their comments**: Read doc comments and inline comments alongside
    the implementation and relevant callees. Apply the rules below to establish accuracy,
    usefulness, and missing caller information. State uncertainty when read-only inspection cannot
-   establish a claim; do not claim an example compiled without execution evidence.
+   establish a claim.
 
 3. **Find affected broader documentation**: Check if changes affect:
    - README files (especially if public APIs changed)
@@ -50,6 +50,9 @@ the shared convention-only severity and configured-lint policy.
 ## Rules
 
 ${applying_rules}
+
+Report each defect once. Use rule_30 for false claims; rule_31 for unclear, redundant, or
+misplaced explanations; and rule_32 for missing required docs or caller obligations.
 
 ${rule_30}
 

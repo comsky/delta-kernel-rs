@@ -19,8 +19,7 @@ many parameter and return types; exhaustive parameter, return, and error section
 Document errors when they change caller behavior or recovery and are part of the intended public
 contract, rather than listing propagated implementation errors. Examples are useful when they
 teach usage or invariants, not mandatory for every API. A type or module explanation may discuss
-several APIs without belonging in the guide. False claims use rule_30; missing usable caller
-contracts use rule_32. Do not duplicate a finding about the same defect.
+several APIs without belonging in the guide.
 
 **Example input (illustrative):** An ordinary local counter increments with `count += 1;`.
 There is no hidden constraint or invariant to explain at that statement.

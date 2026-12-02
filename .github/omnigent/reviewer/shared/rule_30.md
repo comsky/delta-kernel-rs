@@ -18,9 +18,7 @@ documentation.
 **Do not flag:** A correct requirement merely because the implementation violates it. Accurate
 cross-references, including test references, are legitimate. Different levels of detail across
 rustdoc and the guide are valid when they agree. An intentional API change may require updating
-affected descriptions; it does not by itself make the new contract wrong. Missing caller
-obligations belong to rule_32; clarity without a false claim belongs to rule_31. Consolidate
-observations about the same defect rather than report it under multiple rules.
+affected descriptions; it does not by itself make the new contract wrong.
 
 **Example input (illustrative):** `ColumnName::parent` returns `None` for
 `ColumnName::new(["user"])`; a nested column returns its enclosing column name.
