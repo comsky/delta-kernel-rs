@@ -1,0 +1,29 @@
+### rule_26: code placement and API form fit their concern
+
+**Applies when:** Reviewing the crate or module of a helper, type, or API, or its form as an
+inherent method, free function, or trait operation.
+
+**Question:** Does the location and API form fit the concern and actual callers without adding
+an unnecessary dependency or ownership burden? How do related items on the same type organize
+that concern, and is there a reason for a different choice here?
+
+**A finding must show:** The concern, affected callers and dependencies, concrete structural cost,
+and a suitable location or API form that removes that cost while preserving the required behavior.
+Inspect sibling items and cite applicable precedent, or state that none was found.
+
+**Do not flag:** A small helper beside its only caller, a consumer-specific adapter, or a
+different form that fits a different contract. Sibling precedent is evidence, not mandatory
+uniformity. A helper does not require dedicated tests merely because it exists; test effectiveness
+belongs to the test-coverage reviewer. Names and syntax spelling belong to style review.
+
+**Example input (illustrative):** Scan and checkpoint code need the same consumer-independent
+expression traversal. The traversal does not use scan state.
+
+**Incorrect:** Put the traversal on a scan-specific type and require checkpoint code to construct
+that type and import scan-specific dependencies just to traverse an expression.
+
+**Correct:** Put the reusable traversal with expression transforms and let both consumers use it
+without constructing scan state. Keep scan-specific adaptation beside its scan caller.
+
+**Basis:** Existing [placement and form criteria and sibling investigation](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md),
+and Kernel's [shared transform infrastructure](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/kernel/src/transforms/mod.rs).
