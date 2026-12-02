@@ -14,12 +14,8 @@ Use the project's documentation-ownership guidance when proposing a different lo
 
 **Do not flag:** Necessary safety, ownership, lifetime, or invariant detail because it is long.
 Preserve useful test phase comments, accurate cross-references (including test references), and
-examples that clarify usage. Do not impose word or length bans. Signatures already communicate
-many parameter and return types; exhaustive parameter, return, and error sections are unnecessary.
-Document errors when they change caller behavior or recovery and are part of the intended public
-contract, rather than listing propagated implementation errors. Examples are useful when they
-teach usage or invariants, not mandatory for every API. A type or module explanation may discuss
-several APIs without belonging in the guide.
+examples that clarify usage. Do not impose word or length bans. A type or module explanation may
+discuss several APIs without belonging in the guide.
 
 **Example input (illustrative):** An ordinary local counter increments with `count += 1;`.
 There is no hidden constraint or invariant to explain at that statement.

@@ -511,7 +511,8 @@ and a `REVIEW.md` names it with a placeholder line. The line `${review_rules}` s
 | `${maintainer}` | The maintainer role and review criteria | Both maintainer reviewers |
 | `${ci_environment}` | CI restrictions | Every subagent except `disprove-reviewer` |
 
-For example, `agents/docs-reviewer/REVIEW.md` reads:
+For example, `agents/docs-reviewer/REVIEW.md` has this abbreviated structure
+(see [Numbered rules](#numbered-rules) for rule includes):
 
 ```text
 ${project_guidance}

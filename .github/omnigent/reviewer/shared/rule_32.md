@@ -18,9 +18,11 @@ merely to restate a code defect as a docs issue.
 
 **Do not flag:** Missing exhaustive parameter, return, or error inventories already clear from
 the signature, types, or surrounding contract. `# Arguments`, `# Returns`, and `# Errors`
-headings are optional. Require examples where they clarify important usage or invariants,
-with size and number appropriate to the API; a missing example alone does not establish a
-safety defect. A runnable doctest can cover an invariant without a duplicate unit test.
+headings are optional. Document errors when they change caller behavior or recovery and are part
+of the intended public contract, rather than listing propagated implementation errors.
+Examples are not mandatory for every API. Require them where they clarify important usage or
+invariants, with size and number appropriate to the API; a missing example alone does not
+establish a safety defect. A runnable doctest can cover an invariant without a duplicate unit test.
 Required public-item doc comments and usable safety obligations still apply.
 
 **Example input (illustrative):** An unsafe public function `free_value(ptr: *mut Value)`
