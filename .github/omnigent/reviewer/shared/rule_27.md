@@ -12,9 +12,9 @@ tests exercise public APIs end-to-end. Choose the level that can expose the risk
 direct and indirect tests would miss, and a proposed test whose setup, action and assertion can
 detect it. Explain why the selected test level and scenario exercise that risk.
 
-**Do not flag:** A helper adequately covered through tested callers, or the absence of both unit
-and integration tests for one behavior. Trivial getters, Display/Debug formatting and mechanical
-changes do not automatically need dedicated tests. Do not demand 100% coverage or every cloud,
+**Do not flag:** Adequate coverage through tested callers or at one appropriate test level.
+Trivial getters, Display/Debug formatting and mechanical changes do not automatically need
+dedicated tests. Do not demand 100% coverage or every cloud,
 feature or table-state combination; identify a material risk relevant to the change.
 
 **Example input (illustrative):** A change supports loading a snapshot from a checkpoint after
@@ -28,6 +28,7 @@ because the JSON history supplies the state.
 and the earlier JSON commits absent, then checks the expected version, schema and live files.
 This exercises the checkpoint-dependent behavior without requiring a separate test for each helper.
 
-**Basis:** Project [testing guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS.md#testing) and
-[test setup guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS/testing.md); the Test coverage reviewer's coverage
-discovery and scenario-selection process.
+**Basis:** Project
+[testing guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS.md#testing)
+and [test setup guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS/testing.md);
+the Test coverage reviewer's coverage discovery and scenario-selection process.

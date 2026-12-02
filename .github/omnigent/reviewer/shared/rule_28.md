@@ -28,6 +28,7 @@ or returning only the row with value `1`, also passes it.
 **Correct:** Assert that the collected result contains exactly the row with value `2`. That
 observation rejects both the unfiltered result and selection of the wrong row.
 
-**Basis:** Project [testing guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS.md#testing) and
-[assertion helpers](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS/testing.md#common-test-helpers); the Test
-coverage reviewer's assertion-quality and contract-based test-design criteria.
+**Basis:** Project
+[testing guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS.md#testing)
+and [assertion helpers](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS/testing.md);
+the Test coverage reviewer's assertion-quality and contract-based test-design criteria.

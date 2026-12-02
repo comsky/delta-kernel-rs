@@ -25,6 +25,7 @@ after B's cleanup and fail because its table has disappeared.
 **Correct:** Give each test its own temporary table directory, retaining its lifetime until the
 test's operations finish. B's cleanup then cannot remove A's table.
 
-**Basis:** Project [parallel-test and runtime guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS.md#common-gotchas) and
-[engine/table setup helpers](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS/testing.md#common-test-helpers);
+**Basis:** Project
+[runtime guidance](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS.md#common-gotchas)
+and [table setup helpers](https://github.com/delta-io/delta-kernel-rs/blob/main/AGENTS/testing.md);
 the Test coverage reviewer's independence and flakiness criteria.
