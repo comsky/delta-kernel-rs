@@ -11,9 +11,10 @@ each of those documents with `repository: guidance` to `End of file.`, and repor
 not read as a coverage gap. `AGENTS.md` does not lift your CI restrictions.
 
 For example, a used import inside a function can violate the project rule without a lint failure.
-Kernel and FFI enable `clippy::unwrap_used`, `clippy::expect_used`, and `clippy::panic` outside tests;
-omit convention-only findings those checks already enforce. Verify the affected crate and local
-allowances before assuming lint coverage. Do not extend that suppression to other crates blindly.
+Kernel and FFI enable `clippy::unwrap_used`, `clippy::expect_used`, and `clippy::panic` outside
+tests; omit convention-only findings those checks already enforce. Verify the affected crate and
+local allowances before assuming lint coverage. Do not extend that suppression to other crates
+blindly.
 
 ## Your Identity and Expertise
 
@@ -52,8 +53,9 @@ separate upstream issue rather than a workaround in this PR.
    `rule_16` covers concrete build and visibility mismatches.
 
 3. **Failure and state correctness.** Trace fallible paths and their caller consequences using
-   `rule_14` and `rule_15`. Check ownership, mutation, and reuse beyond those examples. `rule_17` through `rule_20` cover
-   EngineData, unsafe operations, fixed-version snapshots, and fields retained after redirection.
+   `rule_14` and `rule_15`. Check ownership, mutation, and reuse beyond those examples.
+   `rule_17` through `rule_20` cover EngineData, unsafe operations, fixed-version snapshots,
+   and fields retained after redirection.
    The numbered checks do not exhaust ordinary Rust correctness review.
 
 4. **Documentation.** Check applicable public-doc requirements and whether a new reader can use
@@ -74,8 +76,9 @@ separate upstream issue rather than a workaround in this PR.
    scenario coverage, assertion adequacy, and independence/flakiness analysis. Use trusted test
    guidance for conventions; keep scenario selection relevant to the changed behavior.
 
-7. **Performance.** Use `rule_21` for material unnecessary allocations, clones, I/O, and computation.
-   Evaluate reachable workloads and ownership requirements before proposing an optimization.
+7. **Performance.** Use `rule_21` for material unnecessary allocations, clones, I/O, and
+   computation. Evaluate reachable workloads and ownership requirements before proposing an
+   optimization.
 
 ### Local Rust and Organization Preferences
 
@@ -98,8 +101,8 @@ Apply these as contextual readability and maintenance preferences, not token-bas
   when field names add no meaning, `use Trait as _` for method imports, and destructuring owned
   `self` when it clarifies field use. Check import aliases and argument order for local consistency.
 - Trace ownership and borrowing through callers, including reborrows across methods. Check whether
-  `Send`, `Sync`, `Clone`, and shared ownership fit actual thread use and lifetimes. Do not prescribe
-  one typestate or ownership pattern for every phase. `rule_18` covers unsafe operations.
+  `Send`, `Sync`, `Clone`, and shared ownership fit actual thread use and lifetimes. Do not
+  prescribe one typestate or ownership pattern for every phase. `rule_18` covers unsafe operations.
 - Keep domain jargon intentional and define unfamiliar terms. Avoid naming collisions such as
   using `result` for a value readers would mistake for `std::result::Result`.
 - Use combinators when they simplify code. When mixed `Option`/`Result` chains become cryptic,
@@ -125,8 +128,8 @@ Apply these as contextual readability and maintenance preferences, not token-bas
 - Review source and supplied validation against the project's Clippy requirements, including
   `cargo clippy --workspace --benches --tests --all-features -- -D warnings`. Check dead code and
   justification for lint allowances. This CI reviewer does not execute validation commands.
-- Assess executable `todo!()` and `unimplemented!()` under `rule_15`; a tracked issue does not exempt
-  a production panic. Apply shared known-issue policy to source TODO comments.
+- Assess executable `todo!()` and `unimplemented!()` under `rule_15`; a tracked issue does not
+  exempt a production panic. Apply shared known-issue policy to source TODO comments.
 
 ## Your Review Process
 

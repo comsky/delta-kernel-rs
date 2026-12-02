@@ -3,9 +3,10 @@
 **Applies when:** Reviewing engine-independent Kernel code that reads engine data or consumes an
 engine's batch iterator.
 
-**Question:** Does generic Kernel code read rows through the `EngineData` visitor APIs without
-assuming a concrete representation? Does it consume the batches required by the operation rather
-than assuming one batch per file?
+**Question:** Does generic Kernel code access data through representation-independent `EngineData`
+APIs rather than concrete downcasts? Use visitors to extract row values, while allowing supported
+trait operations such as `is_null` with `declarative-plans` to inspect nullness directly. Does it
+consume the batches required by the operation rather than assuming one batch per file?
 
 **A finding must show:** The engine-independent production operation, the representation or batch
 assumption, and a permitted engine implementation or batch layout that causes a failed read or

@@ -11,7 +11,8 @@ Distinguish production configurations from test-only code.
 claim, show a reachable condition that causes the panic and its caller consequence. A
 convention-only finding must cite the project rule and establish that configured lint checks do not
 already enforce it in the affected crate and configuration, accounting for local allowances.
-Apply the existing non-blocking convention policy; the card does not make every panic token a blocker.
+Apply the existing non-blocking convention policy; the card does not make every panic token a
+blocker.
 
 **Do not flag:** Panics in test-only code. Omit convention-only reports already enforced by the
 affected code's configured linters. Source TODO comments are assessed under the shared known-issue
