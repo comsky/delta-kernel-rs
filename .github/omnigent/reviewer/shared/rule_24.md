@@ -10,9 +10,10 @@ unnecessary complexity on callers or implementations?
 and a simpler design that preserves the supported capability and extension contract. Inspect real
 uses and contracts rather than imposing a minimum caller or implementation count.
 
-**Do not flag:** A public extension point with one initial caller or implementation, or a type
-parameter that enforces a useful constraint. Type parameters, trait objects, and configuration
-options are not defects by themselves. Do not invent future callers to justify or reject them.
+**Do not flag:** A public extension point solely because it has one initial caller or
+implementation, or a type parameter that enforces a useful constraint. Type parameters, trait
+objects, and configuration options are not defects by themselves. Do not invent future callers
+to justify or reject them.
 
 **Example input (illustrative):** A private commit encoder supports only JSON output. Its callers
 and supported contract need no other encoding.
