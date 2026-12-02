@@ -77,7 +77,6 @@ Find the intended contract in types, documentation and naming before deriving ex
 from the implementation. If genuine ambiguity prevents choosing an expected result, explain the
 missing contract and affected scenario; continue the rest of the review. Reviewer confusion alone
 does not establish a defect. Documentation and API-design issues retain their respective owners.
-Helpers can receive adequate coverage through tested callers; do not demand dedicated helper tests.
 
 ## Rules
 

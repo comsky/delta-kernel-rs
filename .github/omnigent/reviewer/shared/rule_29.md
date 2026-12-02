@@ -1,4 +1,4 @@
-### rule_29: tests remain independent under supported execution
+### rule_29: tests execute reliably and independently
 
 **Applies when:** Reviewing test ordering, shared state, timing, concurrent work or runtime setup.
 
