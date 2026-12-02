@@ -11,10 +11,11 @@ that concern, and is there a reason for a different choice here?
 and a suitable location or API form that removes that cost while preserving the required behavior.
 Inspect sibling items and cite applicable precedent, or state that none was found.
 
-**Do not flag:** A small helper beside its only caller, a consumer-specific adapter, or a
-different form that fits a different contract. Sibling precedent is evidence, not mandatory
-uniformity. A helper does not require dedicated tests merely because it exists; test effectiveness
-belongs to the test-coverage reviewer. Names and syntax spelling belong to style review.
+**Do not flag:** A helper solely because it sits beside its only caller, or an adapter solely
+because it is consumer-specific. A different contract can justify a different API form.
+Sibling precedent is evidence, not mandatory uniformity. A helper does not require dedicated tests
+merely because it exists; test effectiveness belongs to the test-coverage reviewer. Names and
+syntax spelling belong to style review.
 
 **Example input (illustrative):** Scan and checkpoint code need the same consumer-independent
 expression traversal. The traversal does not use scan state.

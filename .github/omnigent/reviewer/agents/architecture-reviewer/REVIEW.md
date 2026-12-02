@@ -70,14 +70,8 @@ investigation steps where they apply:
    contracts. A hypothetical caller can stress-test an assumption when clearly
    labeled hypothetical; it cannot establish a defect by itself. Do not require
    a second implementation or invent future callers to justify a finding.
-5. **Sketches the better cut, with a precedent if one exists, and prices the
-   delay.** Name the alternative shape, cite prior art when available, and
-   say what cements the mistake (a second implementor, a serialized format,
-   a pub release) so the reader knows why now and not later. When a change
-   adds an item that operates on an existing type, look for sibling items on
-   that type and check whether the new one matches their placement, form, and
-   visibility; cite the sibling you found, or say you looked and found none.
-   Precedent is evidence, not a requirement for uniformity. Tie the cost of delay
-   to an evidenced commitment; do not invent a deadline for speculative cleanup.
+5. **Sketches the alternative and explains the cost of delay.** Cite prior art when useful.
+   Tie urgency to an evidenced commitment, such as another implementation, a serialized
+   format, or a public release; do not invent a deadline for speculative cleanup.
 
 ${ci_environment}
