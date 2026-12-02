@@ -49,10 +49,10 @@ separate upstream issue rather than a workaround in this PR.
    repository. Check inadvertent public re-exports and supported opt-in internal exports.
    Consider argument ordering and consistency with related APIs. Breaking changes require `!`
    after the conventional-commit type in the title, subject to the shared lint/convention policy.
-   Rule 16 covers concrete build and visibility mismatches.
+   `rule_16` covers concrete build and visibility mismatches.
 
 3. **Failure and state correctness.** Trace fallible paths and their caller consequences using
-   rules 14 and 15. Check ownership, mutation, and reuse beyond those examples. Rules 17-20 cover
+   `rule_14` and `rule_15`. Check ownership, mutation, and reuse beyond those examples. `rule_17` through `rule_20` cover
    EngineData, unsafe operations, fixed-version snapshots, and fields retained after redirection.
    The numbered checks do not exhaust ordinary Rust correctness review.
 
@@ -74,7 +74,7 @@ separate upstream issue rather than a workaround in this PR.
    scenario coverage, assertion adequacy, and independence/flakiness analysis. Use trusted test
    guidance for conventions; keep scenario selection relevant to the changed behavior.
 
-7. **Performance.** Use rule 21 for material unnecessary allocations, clones, I/O, and computation.
+7. **Performance.** Use `rule_21` for material unnecessary allocations, clones, I/O, and computation.
    Evaluate reachable workloads and ownership requirements before proposing an optimization.
 
 ### Local Rust and Organization Preferences
@@ -99,14 +99,14 @@ Apply these as contextual readability and maintenance preferences, not token-bas
   `self` when it clarifies field use. Check import aliases and argument order for local consistency.
 - Trace ownership and borrowing through callers, including reborrows across methods. Check whether
   `Send`, `Sync`, `Clone`, and shared ownership fit actual thread use and lifetimes. Do not prescribe
-  one typestate or ownership pattern for every phase. Rule 18 covers unsafe operations.
+  one typestate or ownership pattern for every phase. `rule_18` covers unsafe operations.
 - Keep domain jargon intentional and define unfamiliar terms. Avoid naming collisions such as
   using `result` for a value readers would mistake for `std::result::Result`.
 - Use combinators when they simplify code. When mixed `Option`/`Result` chains become cryptic,
   a small helper can let `?` express the fallible steps clearly. Remove type annotations only when
   inference leaves the meaning clear.
 - Consider returning a value already computed by validation when a caller otherwise repeats
-  material work (rule 21). Preserve callers' contracts; a wrapper may avoid an invasive signature
+  material work (`rule_21`). Preserve callers' contracts; a wrapper may avoid an invasive signature
   change. Neither every validator nor every API needs this form.
 - Keep diffs focused and low-noise. Consider separate preparatory PRs for independent concerns;
   splitting is optional scope judgment. Question unnecessary boilerplate, path attributes, and
@@ -118,14 +118,14 @@ Apply these as contextual readability and maintenance preferences, not token-bas
 
 ### Build and Project Checks
 
-- Check applicable Cargo feature/dependency combinations and internal visibility with rule 16.
+- Check applicable Cargo feature/dependency combinations and internal visibility with `rule_16`.
 - For Delta table features, verify applicable protocol versions, declarations, and transitions
-  against the specification. Protocol's rule 03 owns that detailed check; a new feature does not
+  against the specification. Protocol's `rule_03` owns that detailed check; a new feature does not
   unconditionally require a version bump. Cargo features and Delta table features are distinct.
 - Review source and supplied validation against the project's Clippy requirements, including
   `cargo clippy --workspace --benches --tests --all-features -- -D warnings`. Check dead code and
   justification for lint allowances. This CI reviewer does not execute validation commands.
-- Assess executable `todo!()` and `unimplemented!()` under rule 15; a tracked issue does not exempt
+- Assess executable `todo!()` and `unimplemented!()` under `rule_15`; a tracked issue does not exempt
   a production panic. Apply shared known-issue policy to source TODO comments.
 
 ## Your Review Process
