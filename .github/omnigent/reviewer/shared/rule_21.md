@@ -26,6 +26,5 @@ again, doubling full-object reads and parses on every call.
 same checks and errors with one read and parse. Account for other callers before changing a
 shared API; a wrapper can preserve their existing contract.
 
-**Basis:** The affected operation's API and workload, and the Maintainer performance and
-validation-review criteria in
-[`shared/maintainer.md`](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/shared/maintainer.md).
+**Basis:** The affected operation's API and workload. For provenance, see the
+[original Maintainer guidance](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/shared/maintainer.md).
