@@ -25,6 +25,6 @@ protocol decision.
 **Correct:** Kernel makes the feature eligibility decision and asks `JsonHandler` to write the
 permitted JSON. Storage implementations retain responsibility for performing that I/O.
 
-**Basis:** Existing [abstraction and layering criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission),
+**Basis:** [Former abstraction and layering criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission) (superseded by this rule),
 the [Kernel/engine boundary](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/AGENTS/architecture.md#boundaries-that-matter-in-implementation-work),
 and the [`Engine` contract](https://docs.rs/delta_kernel/latest/delta_kernel/trait.Engine.html).

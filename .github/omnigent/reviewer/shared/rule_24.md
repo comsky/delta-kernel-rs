@@ -25,6 +25,6 @@ operation behind it.
 **Correct:** Use a private JSON encoding operation for that contract, without the binary method
 or its stubs. Retain extension points where the supported contract actually requires them.
 
-**Basis:** Existing [speculative-generality criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission),
-qualified by the connector extension contract and optional capabilities in
+**Basis:** [Former speculative-generality criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission) (superseded by this rule),
+and the connector extension contract and optional capabilities in
 [`Engine`](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/kernel/src/lib.rs#L1178-L1207).

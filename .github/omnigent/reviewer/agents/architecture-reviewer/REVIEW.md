@@ -68,8 +68,7 @@ investigation steps where they apply:
 4. **Checks callers and extension contracts.** Inspect existing callers and
    implementations, including supported external use and documented extension
    contracts. A hypothetical caller can stress-test an assumption when clearly
-   labeled hypothetical; it cannot establish a defect by itself. Do not require
-   a second implementation or invent future callers to justify a finding.
+   labeled hypothetical; it cannot establish a defect by itself.
 5. **Sketches the alternative and explains the cost of delay.** Cite prior art when useful.
    Tie urgency to an evidenced commitment, such as another implementation, a serialized
    format, or a public release; do not invent a deadline for speculative cleanup.

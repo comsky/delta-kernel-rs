@@ -26,5 +26,5 @@ that type and import scan-specific dependencies just to traverse an expression.
 **Correct:** Put the reusable traversal with expression transforms and let both consumers use it
 without constructing scan state. Keep scan-specific adaptation beside its scan caller.
 
-**Basis:** Existing [placement and form criteria and sibling investigation](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md),
+**Basis:** [Former placement and form criteria and sibling investigation](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md) (superseded by this rule),
 and Kernel's [shared transform infrastructure](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/kernel/src/transforms/mod.rs).

@@ -24,4 +24,4 @@ feature addition now requires updating and reconciling both definitions.
 **Correct:** Reuse or extend the existing representation and conversion. Keep any API-specific
 formatting in an adapter so the supported-feature definition has one owner.
 
-**Basis:** Existing [duplicated-concept criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission).
+**Basis:** [Former duplicated-concept criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission) (superseded by this rule).

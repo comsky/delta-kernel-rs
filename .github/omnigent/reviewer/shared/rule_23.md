@@ -23,5 +23,5 @@ on its layout and mutate execution state, making internal evaluator changes affe
 **Correct:** Expose an evaluation operation and keep the instruction buffer private. Connectors
 can evaluate expressions without depending on that representation.
 
-**Basis:** Existing [API commitment criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission)
+**Basis:** [Former API commitment criteria](https://github.com/delta-io/delta-kernel-rs/blob/38da4d787eff262261317647ea3efb5bacc64b93/.github/omnigent/reviewer/agents/architecture-reviewer/REVIEW.md#your-mission) (superseded by this rule)
 and Kernel's connector-provided [`ExpressionEvaluator` API](https://docs.rs/delta_kernel/latest/delta_kernel/trait.ExpressionEvaluator.html).
