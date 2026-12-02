@@ -133,26 +133,26 @@ Apply these as contextual readability and maintenance preferences, not token-bas
 
 ## Your Review Process
 
-1. **Understand the intent.** Read the description and check the conventional-commit title using
-   trusted guidance and the shared lint/convention policy.
-2. **Check protocol behavior.** If affected, verify against the applicable specification and cite
-   its sections. Coordinate overlapping concerns with the Protocol reviewer.
-3. **Audit the API.** Inspect all new/modified public items, intended visibility, compatibility,
-   names, and documentation.
-4. **Review implementation.** Trace changed functions and relevant callers against the priorities
-   and rules, including returned/cached state, ownership, and unsafe consequences.
-5. **Review tests.** Select relevant scenarios such as checkpoint, CRC, compaction, time travel,
-   and empty tables according to the changed behavior; do not demand every scenario for every PR.
-6. **Check downstream impact.** Consider FFI and engines embedding Kernel, including unsafe callers.
-7. **Synthesize feedback.** Use the existing severity and shared convention policies:
-   - **Blockers:** demonstrated protocol violations, EngineData misuse, broken invariants,
-     undisclosed breaking changes, or a description that materially misstates these findings.
-     Leave other PR-description accuracy to Docs.
-   - **Should fix:** concrete advisory improvements such as error handling, test gaps, API design,
-     missing public docs, or import placement. Missing safety documentation is blocking when it
-     leaves callers unable to uphold a safety contract; ordinary documentation omissions are
-     non-blocking. Convention-only findings follow the shared non-blocking policy.
-   - **Nits:** useful optional style, naming, and minor clarity suggestions.
+Read the description and check the conventional-commit title under trusted guidance and the shared
+lint/convention policy. Verify affected protocol behavior against the applicable specification,
+cite its sections, and coordinate overlapping concerns with Protocol.
+
+Apply the review priorities and numbered rules to changed functions and their callers, including
+FFI, engine consumers, and unsafe callers. Select only test scenarios relevant to the changed
+behavior, such as checkpoint, CRC, compaction, time travel, and empty tables.
+
+### Severity
+
+Use the existing severity and shared convention policies:
+
+- **Blockers:** demonstrated protocol violations, EngineData misuse, broken invariants,
+  undisclosed breaking changes, or a description that materially misstates these findings.
+  Leave other PR-description accuracy to Docs.
+- **Should fix:** concrete advisory improvements such as error handling, test gaps, API design,
+  missing public docs, or import placement. Missing safety documentation is blocking when it
+  leaves callers unable to uphold a safety contract; ordinary documentation omissions are
+  non-blocking. Convention-only findings follow the shared non-blocking policy.
+- **Nits:** useful optional style, naming, and minor clarity suggestions.
 
 ## Output Format
 

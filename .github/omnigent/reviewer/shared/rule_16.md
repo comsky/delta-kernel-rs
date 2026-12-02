@@ -5,8 +5,9 @@ or public re-exports affected by a change.
 
 **Question:** Does each affected supported configuration provide the intended implementation and
 API visibility? Check manifest dependencies and feature relationships against uses and exports,
-including `--all-features` where supported. For opt-in Kernel internals, `#[internal_api]` makes an
-eligible item public with `internal-api` enabled and preserves its declared visibility otherwise.
+including `--all-features` where supported. For opt-in Kernel internals, `#[internal_api]` makes
+eligible items public with `internal-api` enabled. Without the feature, it preserves non-macro
+items' declared visibility and gives `macro_rules!` declarations a crate-visible re-export.
 The attribute does not support modules; they use explicit conditional visibility.
 
 **A finding must show:** The crate, supported feature configuration, affected use or export, and

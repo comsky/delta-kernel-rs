@@ -683,8 +683,8 @@ To change a version:
 
 ### Why are there two maintainer reviewers with identical `REVIEW.md` files?
 
-The maintainer criteria are one file, `shared/maintainer.md`. The two `REVIEW.md` files only name
-shared blocks, and `tests/test_prepare_reviewer.py` fails if they differ. Two directories remain
+Both maintainer reviewers include the same shared guidance and numbered rules.
+`tests/test_prepare_reviewer.py` checks that their `REVIEW.md` files match. Two directories remain
 for two reasons:
 
 - Omnigent ties a harness and a model to one agent directory's `config.yaml`. Reviewing with

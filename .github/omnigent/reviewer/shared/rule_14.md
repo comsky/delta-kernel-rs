@@ -12,9 +12,9 @@ while preserving the original error when returning it or attaching it as a sourc
 **A finding must show:** The failing operation, its error or recovery contract, the changed
 handling, and the resulting loss of actionable information or incorrect caller decision.
 
-**Do not flag:** Intentional handling, source-preserving conversion, or a fallback permitted by
-the operation's contract. Errors need not all propagate unchanged, and an optional optimization
-may fail without failing the enclosing operation.
+**Do not flag:** Handling, conversion, or fallback that preserves the failure information and
+recovery behavior required by the operation's contract. Errors need not propagate unchanged,
+and an optional optimization may fail without failing the enclosing operation.
 
 **Example input (illustrative):** A required JSON read returns an I/O error. Its caller needs to
 distinguish a failed read from a successfully read file containing no actions.
